@@ -1,7 +1,8 @@
 
   # Department of Foreign Affairs Redesigned Website
 
-  This is a code bundle for Department of Foreign Affairs Redesigned Website. The original project is available at https://www.figma.com/design/YkeJAoEapstwtHMoSyiPPM/Department-of-Foreign-Affairs-Redesigned-Website.
+This is a personal project to redesign the outdated website of DFA for easier accessiblity catered to the masses. 
+Site here: https://department-of-foreign-affairs-redesigned-website.vercel.app
 
   ## Running the code
 
