@@ -5,6 +5,7 @@ import {
   ArrowRight, CheckCircle2, Bell, Globe, AlertCircle,
   Building2, Info, ExternalLink, Shield, Search,
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 import dfaLogoColor from "../assets/dfa-logo-color.png";
 import dfaLogoWhite from "../assets/dfa-logo-white.png";
@@ -842,6 +843,7 @@ export default function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
